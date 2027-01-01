@@ -1,0 +1,41 @@
+ResumeIQ – AI-Powered Resume Analyzer
+
+About the Project
+
+ResumeIQ is an AI-powered resume analyzer that compares a candidate's resume with a job description and identifies relevant skills.
+
+Features
+
+- Upload PDF resumes
+- Extract text automatically from PDF files
+- Calculate resume and job description similarity
+- Calculate skill matching percentage
+- Identify matched and missing skills
+- Provide resume improvement recommendations
+
+Technologies Used
+
+- Python
+- Google Colab
+- Gradio
+- Scikit-learn
+- TF-IDF
+- Cosine Similarity
+- PyPDF
+
+How It Works
+
+1. Upload your PDF resume.
+2. Paste the job description.
+3. ResumeIQ extracts text from the resume.
+4. It compares the resume with the job description.
+5. It displays similarity scores and skill matching results.
+6. It provides recommendations for improvement.
+
+Project Objective
+
+To help job seekers improve their resumes and understand how well their skills match job requirements.
+
+Developed By
+
+AI/ML Internship Portfolio Project
